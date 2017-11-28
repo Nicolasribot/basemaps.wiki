@@ -81,25 +81,27 @@ The following base styles are defined in generate_styles.py:
 
 Based on the defined base styles, the following styles are available when running make command to generate mapfiles (style alias name and base style combination are shown)
 
-* "default": "default"
-* "google": "default,outlined,google"
-* "googleosm2pgsql": "default,outlined,google,osm2pgsql"
-* "bing": "default,outlined,bing"
-* "michelin": "default,outlined,centerlined,michelin"
-* "default-symbols": "default,symbols"
-* "default-grayscale": "default,outlined,grayscale"
-* "google-buildings-symbols": "default,outlined,google,symbols,buildings"
-* "google-buildings-symbols-grayscale": "default,outlined,google,symbols,buildings,grayscale"
-* "bing-buildings-symbols": "default,outlined,bing,symbols,buildings"
-* "bing-buildings-symbols-grayscale": "default,outlined,bing,symbols,buildings,grayscale"
-* "michelin-buildings-symbols": "default,outlined,michelin,symbols,buildings"
-* "michelin-buildings-symbols-grayscale": "default,outlined,michelin,symbols,buildings,grayscale"
-* "google-no-labels": "default,outlined,google,geoms_only,buildings"
-* "google-no-labels-grayscale": "default,outlined,google,geoms_only,buildings,grayscale"
-* "google-labels-only": "default,outlined,google,labels_only"
-* "symbols-only": "symbols,symbols_only"
+* default: default
+* google: default,outlined,google
+* googleosm2pgsql: default,outlined,google,osm2pgsql
+* bing: default,outlined,bing
+* michelin: default,outlined,centerlined,michelin
+* default-symbols: default,symbols
+* default-grayscale: default,outlined,grayscale
+* google-buildings-symbols: default,outlined,google,symbols,buildings
+* google-buildings-symbols-grayscale: default,outlined,google,symbols,buildings,grayscale
+* bing-buildings-symbols: default,outlined,bing,symbols,buildings
+* bing-buildings-symbols-grayscale: default,outlined,bing,symbols,buildings,grayscale
+* michelin-buildings-symbols: default,outlined,michelin,symbols,buildings
+* michelin-buildings-symbols-grayscale: default,outlined,michelin,symbols,buildings,grayscale
+* google-no-labels: default,outlined,google,geoms_only,buildings
+* google-no-labels-grayscale: default,outlined,google,geoms_only,buildings,grayscale
+* google-labels-only: default,outlined,google,labels_only
+* symbols-only: symbols,symbols_only
+
 
 
 = TODO =
 
-Correct paragraph: 5 styles and not 2 
+* Correct paragraph: 5 styles and not 2 
+* sample screenshots for styles
