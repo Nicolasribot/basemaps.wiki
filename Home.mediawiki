@@ -17,6 +17,7 @@ The following parameters are configurable at the top of the Makefile:
 * '''OSM_PREFIX''': the prefix of the table names in the postgis database
 * '''OSM_SRID''': EPSG code of the mapfile's output projection (common values are 4326 for lon,lat and 900913 for the Google Mercator projection)
 * '''OSM_UNITS''': MapServer units corresponding to the OSM_SRID (common values: DD or METERS)
+* '''OSM_DB_CONNECTION''': MapServer CONNECTION string to the OSM database
 * '''OSM_EXTENT''': Default extents to use in the generated mapfile (in the same coordinate system as OSM_SRID)
 * '''STYLE''': Name of the map style to generate. Three styles are available to choose from by default: default, google and bing
 
@@ -26,7 +27,7 @@ The generate_style.py script contains the value of all configurable style parame
 
 At the top of the file, the _vars_ array defines the default values of all configurable parameters. Those values are used by the _default_ style.
 
-Then the _style_ array that follows can be used to define custom styles. A custom style inherits the settings of the default style (from the vars array), and then all values set for that style in the _styles_ array override default values. Two sample custom styles are provided as examples: the _google_ and _bing_ styles.
+Then the _style_ array that follows can be used to define custom styles. A custom style inherits the settings of the default style (from the vars array), and then all values set for that style in the _styles_ array override default values. Several sample custom styles are provided as examples (see Supported Map Styles chapter)
 
 = Structure of parameters in generate_style.py =
 
@@ -78,13 +79,26 @@ The following base styles are defined in generate_styles.py:
 
 == sample final styles ==
 
-Based on the defined base styles, the following styles are available when running make command to generate mapfiles:
-* '''default''': a map style with no road casing and few colors, suited for using as a basemap when overlaying other layers without risk of confusion between layers.
-* '''google''': a style combining default, outlined and google base styles
-* '''googleosm2pgsql''': a style resembling the google-maps theme, but using data coming from an osm2pgsql schema rather than imposm
-* '''bing''': a style combining default, outlined and bing base styles
-* '''michelin''': a style combining default, outlined, centerlined and google base styles
-*
+Based on the defined base styles, the following styles are available when running make command to generate mapfiles (style alias name and base style combination are shown)
+
+* "default": "default"
+* "google": "default,outlined,google"
+* "googleosm2pgsql": "default,outlined,google,osm2pgsql"
+* "bing": "default,outlined,bing"
+* "michelin": "default,outlined,centerlined,michelin"
+* "default-symbols": "default,symbols"
+* "default-grayscale": "default,outlined,grayscale"
+* "google-buildings-symbols": "default,outlined,google,symbols,buildings"
+* "google-buildings-symbols-grayscale": "default,outlined,google,symbols,buildings,grayscale"
+* "bing-buildings-symbols": "default,outlined,bing,symbols,buildings"
+* "bing-buildings-symbols-grayscale": "default,outlined,bing,symbols,buildings,grayscale"
+* "michelin-buildings-symbols": "default,outlined,michelin,symbols,buildings"
+* "michelin-buildings-symbols-grayscale": "default,outlined,michelin,symbols,buildings,grayscale"
+* "google-no-labels": "default,outlined,google,geoms_only,buildings"
+* "google-no-labels-grayscale": "default,outlined,google,geoms_only,buildings,grayscale"
+* "google-labels-only": "default,outlined,google,labels_only"
+* "symbols-only": "symbols,symbols_only"
+
 
 = TODO =
 
