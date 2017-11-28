@@ -1,4 +1,5 @@
 = Introduction =
+
 COPIED FROM MAPSERVER/BASEMAPS
 
 This page contains information about the way to tweak map styles using the mapserver/basemaps project.
